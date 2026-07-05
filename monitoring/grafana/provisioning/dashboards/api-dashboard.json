@@ -1,0 +1,26 @@
+{
+  "annotations": { "list": [] },
+  "editable": true,
+  "panels": [
+    {
+      "title": "Requetes HTTP par seconde",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 0 },
+      "targets": [
+        { "expr": "rate(http_requests_total[1m])", "legendFormat": "{{method}} {{path}}" }
+      ]
+    },
+    {
+      "title": "Utilisation memoire (heap)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 },
+      "targets": [
+        { "expr": "nodejs_heap_size_used_bytes", "legendFormat": "heap used" }
+      ]
+    }
+  ],
+  "schemaVersion": 39,
+  "title": "Salle Reservation API",
+  "uid": "salle-api",
+  "version": 1
+}
